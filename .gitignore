@@ -23,3 +23,6 @@ dist-ssr
 *.njsproj
 *.sln
 *.sw?
+
+# 증분 동기화 백업
+data/*.before-sync.json

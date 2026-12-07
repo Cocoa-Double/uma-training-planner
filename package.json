@@ -9,7 +9,8 @@
     "lint": "eslint .",
     "preview": "vite preview",
     "scrape:races": "tsx scraper/crawl-races.ts",
-    "scrape:characters": "tsx scraper/crawl-characters.ts"
+    "scrape:characters": "tsx scraper/crawl-characters.ts",
+    "scrape:sync": "tsx scraper/sync-new-data.ts"
   },
   "dependencies": {
     "react": "^19.2.7",
