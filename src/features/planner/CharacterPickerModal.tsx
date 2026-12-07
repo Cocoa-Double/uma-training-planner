@@ -6,6 +6,18 @@ import "./CharacterPickerModal.css";
 
 const characters = charactersData as Character[];
 
+/** 검색용 정규화: 공백 제거 + 소문자. "골드시티" 로도 "골드 시티" 가 검색되도록. */
+function normalizeForSearch(text: string): string {
+  return text.replace(/\s+/g, "").toLowerCase();
+}
+
+/** 캐릭터별 검색 키 (이름 + 별명) 를 미리 정규화해 둔다. */
+const searchIndex = characters.map((c) => ({
+  character: c,
+  name: normalizeForSearch(c.name),
+  epithet: normalizeForSearch(c.epithet),
+}));
+
 interface Props {
   open: boolean;
   onClose: () => void;
@@ -16,13 +28,11 @@ export function CharacterPickerModal({ open, onClose, onSelect }: Props) {
   const [query, setQuery] = useState("");
 
   const filtered = useMemo(() => {
-    if (!query) return characters;
-    const q = query.toLowerCase();
-    return characters.filter(
-      (c) =>
-        c.name.toLowerCase().includes(q) ||
-        c.epithet.toLowerCase().includes(q)
-    );
+    const q = normalizeForSearch(query);
+    if (!q) return characters;
+    return searchIndex
+      .filter((entry) => entry.name.includes(q) || entry.epithet.includes(q))
+      .map((entry) => entry.character);
   }, [query]);
 
   useEffect(() => {
@@ -86,4 +96,4 @@ export function CharacterPickerModal({ open, onClose, onSelect }: Props) {
       </div>
     </div>
   );
-}
+}
