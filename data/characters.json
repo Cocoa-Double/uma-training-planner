@@ -46300,6 +46300,320 @@
     "sourceUrl": "https://uma.inven.co.kr/db/chara/109301"
   },
   {
+    "id": "109302",
+    "name": "케이에스 미라클",
+    "epithet": "가을빛 안단테",
+    "fullName": "[가을빛 안단테] 케이에스 미라클",
+    "rarity": 3,
+    "cv": "사토 히나타",
+    "images": {
+      "icon": "/images/chara/109302_icon.png",
+      "casual": "/images/chara/109302_casual.png",
+      "race": "/images/chara/109302_race.png"
+    },
+    "stats": {
+      "initial": {
+        "speed": 104,
+        "stamina": 65,
+        "power": 97,
+        "guts": 91,
+        "wit": 93
+      },
+      "max": {
+        "speed": 128,
+        "stamina": 80,
+        "power": 118,
+        "guts": 112,
+        "wit": 112
+      }
+    },
+    "growthRate": {
+      "speed": 15,
+      "power": 15
+    },
+    "aptitudes": {
+      "surface": {
+        "turf": "A",
+        "dirt": "G"
+      },
+      "distance": {
+        "sprint": "A",
+        "mile": "B",
+        "medium": "G",
+        "long": "G"
+      },
+      "style": {
+        "runner": "E",
+        "leader": "A",
+        "betweener": "B",
+        "chaser": "C"
+      }
+    },
+    "trainingGoals": [
+      {
+        "order": 1,
+        "description": "주니어급 데뷔전에 출전",
+        "raceName": null,
+        "placement": null,
+        "deadline": {
+          "class": "주니어급",
+          "turn": {
+            "month": 6,
+            "half": 2
+          }
+        },
+        "requiredFans": null,
+        "raceInfo": null
+      },
+      {
+        "order": 2,
+        "description": "팬을 5000명 모은다",
+        "raceName": null,
+        "placement": null,
+        "deadline": {
+          "class": "클래식급",
+          "turn": {
+            "month": 4,
+            "half": 2
+          }
+        },
+        "requiredFans": null,
+        "raceInfo": null
+      },
+      {
+        "order": 3,
+        "description": "접시꽃 S에서 5착 이내",
+        "raceName": "접시꽃 S",
+        "placement": "5착",
+        "deadline": {
+          "class": "클래식급",
+          "turn": {
+            "month": 5,
+            "half": 2
+          }
+        },
+        "requiredFans": 1250,
+        "raceInfo": {
+          "grade": "G3",
+          "venue": "교토",
+          "surface": "잔디",
+          "distance": 1200,
+          "distanceCategory": "단거리",
+          "rotation": "우",
+          "side": "내측"
+        }
+      },
+      {
+        "order": 4,
+        "description": "하코다테 스프린트 S에서 1착",
+        "raceName": "하코다테 스프린트 S",
+        "placement": "1착",
+        "deadline": {
+          "class": "클래식급",
+          "turn": {
+            "month": 6,
+            "half": 2
+          }
+        },
+        "requiredFans": 1250,
+        "raceInfo": {
+          "grade": "G3",
+          "venue": "하코다테",
+          "surface": "잔디",
+          "distance": 1200,
+          "distanceCategory": "단거리",
+          "rotation": "우",
+          "side": null
+        }
+      },
+      {
+        "order": 5,
+        "description": "킨랜드컵에서 1착",
+        "raceName": "킨랜드컵",
+        "placement": "1착",
+        "deadline": {
+          "class": "클래식급",
+          "turn": {
+            "month": 8,
+            "half": 2
+          }
+        },
+        "requiredFans": 1500,
+        "raceInfo": {
+          "grade": "G3",
+          "venue": "삿포로",
+          "surface": "잔디",
+          "distance": 1200,
+          "distanceCategory": "단거리",
+          "rotation": "우",
+          "side": null
+        }
+      },
+      {
+        "order": 6,
+        "description": "센토 S에서 1착",
+        "raceName": "센토 S",
+        "placement": "1착",
+        "deadline": {
+          "class": "클래식급",
+          "turn": {
+            "month": 9,
+            "half": 1
+          }
+        },
+        "requiredFans": 1900,
+        "raceInfo": {
+          "grade": "G2",
+          "venue": "한신",
+          "surface": "잔디",
+          "distance": 1200,
+          "distanceCategory": "단거리",
+          "rotation": "우",
+          "side": "내측"
+        }
+      },
+      {
+        "order": 7,
+        "description": "스프린터스 S에서 1착",
+        "raceName": "스프린터스 S",
+        "placement": "1착",
+        "deadline": {
+          "class": "클래식급",
+          "turn": {
+            "month": 9,
+            "half": 2
+          }
+        },
+        "requiredFans": 15000,
+        "raceInfo": {
+          "grade": "G1",
+          "venue": "나카야마",
+          "surface": "잔디",
+          "distance": 1200,
+          "distanceCategory": "단거리",
+          "rotation": "우",
+          "side": "외측"
+        }
+      },
+      {
+        "order": 8,
+        "description": "스완 S에서 1착",
+        "raceName": "스완 S",
+        "placement": "1착",
+        "deadline": {
+          "class": "클래식급",
+          "turn": {
+            "month": 10,
+            "half": 2
+          }
+        },
+        "requiredFans": 1900,
+        "raceInfo": {
+          "grade": "G2",
+          "venue": "교토",
+          "surface": "잔디",
+          "distance": 1400,
+          "distanceCategory": "단거리",
+          "rotation": "우",
+          "side": "외측"
+        }
+      },
+      {
+        "order": 9,
+        "description": "마일 CS에서 3착 이내",
+        "raceName": "마일 CS",
+        "placement": "3착",
+        "deadline": {
+          "class": "클래식급",
+          "turn": {
+            "month": 11,
+            "half": 2
+          }
+        },
+        "requiredFans": 15000,
+        "raceInfo": {
+          "grade": "G1",
+          "venue": "교토",
+          "surface": "잔디",
+          "distance": 1600,
+          "distanceCategory": "마일",
+          "rotation": "우",
+          "side": "외측"
+        }
+      },
+      {
+        "order": 10,
+        "description": "타카마츠노미야 기념에서 1착",
+        "raceName": "타카마츠노미야 기념",
+        "placement": "1착",
+        "deadline": {
+          "class": "시니어급",
+          "turn": {
+            "month": 3,
+            "half": 2
+          }
+        },
+        "requiredFans": 15000,
+        "raceInfo": {
+          "grade": "G1",
+          "venue": "츄쿄",
+          "surface": "잔디",
+          "distance": 1200,
+          "distanceCategory": "단거리",
+          "rotation": "좌",
+          "side": null
+        }
+      },
+      {
+        "order": 11,
+        "description": "야스다 기념에서 1착",
+        "raceName": "야스다 기념",
+        "placement": "1착",
+        "deadline": {
+          "class": "시니어급",
+          "turn": {
+            "month": 6,
+            "half": 1
+          }
+        },
+        "requiredFans": 15000,
+        "raceInfo": {
+          "grade": "G1",
+          "venue": "도쿄",
+          "surface": "잔디",
+          "distance": 1600,
+          "distanceCategory": "마일",
+          "rotation": "좌",
+          "side": null
+        }
+      },
+      {
+        "order": 12,
+        "description": "스프린터스 S에서 1착",
+        "raceName": "스프린터스 S",
+        "placement": "1착",
+        "deadline": {
+          "class": "시니어급",
+          "turn": {
+            "month": 9,
+            "half": 2
+          }
+        },
+        "requiredFans": 15000,
+        "raceInfo": {
+          "grade": "G1",
+          "venue": "나카야마",
+          "surface": "잔디",
+          "distance": 1200,
+          "distanceCategory": "단거리",
+          "rotation": "우",
+          "side": "외측"
+        }
+      }
+    ],
+    "sourceUrl": "https://uma.inven.co.kr/db/chara/109302"
+  },
+  {
     "id": "109401",
     "name": "정글 포켓",
     "epithet": "왕의 함성",
@@ -46814,6 +47128,275 @@
       }
     ],
     "sourceUrl": "https://uma.inven.co.kr/db/chara/109601"
+  },
+  {
+    "id": "109701",
+    "name": "스틸 인 러브",
+    "epithet": "진홍빛 염원의 서의",
+    "fullName": "[진홍빛 염원의 서의] 스틸 인 러브",
+    "rarity": 3,
+    "cv": "미야시타 사키",
+    "images": {
+      "icon": "/images/chara/109701_icon.png",
+      "casual": "/images/chara/109701_casual.png",
+      "race": "/images/chara/109701_race.png"
+    },
+    "stats": {
+      "initial": {
+        "speed": 91,
+        "stamina": 89,
+        "power": 97,
+        "guts": 90,
+        "wit": 83
+      },
+      "max": {
+        "speed": 112,
+        "stamina": 109,
+        "power": 119,
+        "guts": 110,
+        "wit": 100
+      }
+    },
+    "growthRate": {
+      "stamina": 10,
+      "power": 10,
+      "guts": 10
+    },
+    "aptitudes": {
+      "surface": {
+        "turf": "A",
+        "dirt": "G"
+      },
+      "distance": {
+        "sprint": "C",
+        "mile": "A",
+        "medium": "A",
+        "long": "G"
+      },
+      "style": {
+        "runner": "G",
+        "leader": "A",
+        "betweener": "A",
+        "chaser": "F"
+      }
+    },
+    "trainingGoals": [
+      {
+        "order": 1,
+        "description": "주니어급 데뷔전에 출전",
+        "raceName": null,
+        "placement": null,
+        "deadline": {
+          "class": "주니어급",
+          "turn": {
+            "month": 6,
+            "half": 2
+          }
+        },
+        "requiredFans": null,
+        "raceInfo": null
+      },
+      {
+        "order": 2,
+        "description": "팬을 5000명 모은다",
+        "raceName": null,
+        "placement": null,
+        "deadline": {
+          "class": "클래식급",
+          "turn": {
+            "month": 3,
+            "half": 2
+          }
+        },
+        "requiredFans": null,
+        "raceInfo": null
+      },
+      {
+        "order": 3,
+        "description": "벚꽃상에서 1착",
+        "raceName": "벚꽃상",
+        "placement": "1착",
+        "deadline": {
+          "class": "클래식급",
+          "turn": {
+            "month": 4,
+            "half": 1
+          }
+        },
+        "requiredFans": 4500,
+        "raceInfo": {
+          "grade": "G1",
+          "venue": "한신",
+          "surface": "잔디",
+          "distance": 1600,
+          "distanceCategory": "마일",
+          "rotation": "우",
+          "side": "외측"
+        }
+      },
+      {
+        "order": 4,
+        "description": "오크스에서 1착",
+        "raceName": "오크스",
+        "placement": "1착",
+        "deadline": {
+          "class": "클래식급",
+          "turn": {
+            "month": 5,
+            "half": 2
+          }
+        },
+        "requiredFans": 6000,
+        "raceInfo": {
+          "grade": "G1",
+          "venue": "도쿄",
+          "surface": "잔디",
+          "distance": 2400,
+          "distanceCategory": "중거리",
+          "rotation": "좌",
+          "side": null
+        }
+      },
+      {
+        "order": 5,
+        "description": "추화상에서 1착",
+        "raceName": "추화상",
+        "placement": "1착",
+        "deadline": {
+          "class": "클래식급",
+          "turn": {
+            "month": 10,
+            "half": 2
+          }
+        },
+        "requiredFans": 7500,
+        "raceInfo": {
+          "grade": "G1",
+          "venue": "교토",
+          "surface": "잔디",
+          "distance": 2000,
+          "distanceCategory": "중거리",
+          "rotation": "우",
+          "side": "내측"
+        }
+      },
+      {
+        "order": 6,
+        "description": "엘리자베스 여왕배에서 3착 이내",
+        "raceName": "엘리자베스 여왕배",
+        "placement": "3착",
+        "deadline": {
+          "class": "클래식급",
+          "turn": {
+            "month": 11,
+            "half": 1
+          }
+        },
+        "requiredFans": 10000,
+        "raceInfo": {
+          "grade": "G1",
+          "venue": "교토",
+          "surface": "잔디",
+          "distance": 2200,
+          "distanceCategory": "중거리",
+          "rotation": "우",
+          "side": "외측"
+        }
+      },
+      {
+        "order": 7,
+        "description": "킨코상에서 3착 이내",
+        "raceName": "킨코상",
+        "placement": "3착",
+        "deadline": {
+          "class": "시니어급",
+          "turn": {
+            "month": 3,
+            "half": 1
+          }
+        },
+        "requiredFans": 2000,
+        "raceInfo": {
+          "grade": "G2",
+          "venue": "츄쿄",
+          "surface": "잔디",
+          "distance": 2000,
+          "distanceCategory": "중거리",
+          "rotation": "좌",
+          "side": null
+        }
+      },
+      {
+        "order": 8,
+        "description": "타카라즈카 기념에서 3착 이내",
+        "raceName": "타카라즈카 기념",
+        "placement": "3착",
+        "deadline": {
+          "class": "시니어급",
+          "turn": {
+            "month": 6,
+            "half": 2
+          }
+        },
+        "requiredFans": 20000,
+        "raceInfo": {
+          "grade": "G1",
+          "venue": "한신",
+          "surface": "잔디",
+          "distance": 2200,
+          "distanceCategory": "중거리",
+          "rotation": "우",
+          "side": "내측"
+        }
+      },
+      {
+        "order": 9,
+        "description": "엘리자베스 여왕배에서 1착",
+        "raceName": "엘리자베스 여왕배",
+        "placement": "1착",
+        "deadline": {
+          "class": "시니어급",
+          "turn": {
+            "month": 11,
+            "half": 1
+          }
+        },
+        "requiredFans": 10000,
+        "raceInfo": {
+          "grade": "G1",
+          "venue": "교토",
+          "surface": "잔디",
+          "distance": 2200,
+          "distanceCategory": "중거리",
+          "rotation": "우",
+          "side": "외측"
+        }
+      },
+      {
+        "order": 10,
+        "description": "재팬컵에서 1착",
+        "raceName": "재팬컵",
+        "placement": "1착",
+        "deadline": {
+          "class": "시니어급",
+          "turn": {
+            "month": 11,
+            "half": 2
+          }
+        },
+        "requiredFans": 25000,
+        "raceInfo": {
+          "grade": "G1",
+          "venue": "도쿄",
+          "surface": "잔디",
+          "distance": 2400,
+          "distanceCategory": "중거리",
+          "rotation": "좌",
+          "side": null
+        }
+      }
+    ],
+    "sourceUrl": "https://uma.inven.co.kr/db/chara/109701"
   },
   {
     "id": "109801",
@@ -49757,6 +50340,252 @@
       }
     ],
     "sourceUrl": "https://uma.inven.co.kr/db/chara/110601"
+  },
+  {
+    "id": "110602",
+    "name": "히시 미라클",
+    "epithet": "해피・리틀・노츠",
+    "fullName": "[해피・리틀・노츠] 히시 미라클",
+    "rarity": 3,
+    "cv": "카스가 사쿠라",
+    "images": {
+      "icon": "/images/chara/110602_icon.png",
+      "casual": "/images/chara/110602_casual.png",
+      "race": "/images/chara/110602_race.png"
+    },
+    "stats": {
+      "initial": {
+        "speed": 92,
+        "stamina": 83,
+        "power": 102,
+        "guts": 85,
+        "wit": 88
+      },
+      "max": {
+        "speed": 112,
+        "stamina": 101,
+        "power": 125,
+        "guts": 103,
+        "wit": 109
+      }
+    },
+    "growthRate": {
+      "stamina": 14,
+      "power": 8,
+      "guts": 8
+    },
+    "aptitudes": {
+      "surface": {
+        "turf": "A",
+        "dirt": "G"
+      },
+      "distance": {
+        "sprint": "G",
+        "mile": "G",
+        "medium": "A",
+        "long": "A"
+      },
+      "style": {
+        "runner": "G",
+        "leader": "C",
+        "betweener": "A",
+        "chaser": "B"
+      }
+    },
+    "trainingGoals": [
+      {
+        "order": 1,
+        "description": "주니어급 데뷔전에 출전",
+        "raceName": null,
+        "placement": null,
+        "deadline": {
+          "class": "주니어급",
+          "turn": {
+            "month": 6,
+            "half": 2
+          }
+        },
+        "requiredFans": null,
+        "raceInfo": null
+      },
+      {
+        "order": 2,
+        "description": "팬을 8000명 모은다",
+        "raceName": null,
+        "placement": null,
+        "deadline": {
+          "class": "클래식급",
+          "turn": {
+            "month": 5,
+            "half": 2
+          }
+        },
+        "requiredFans": null,
+        "raceInfo": null
+      },
+      {
+        "order": 3,
+        "description": "고베 신문배에서 3착 이내",
+        "raceName": "고베 신문배",
+        "placement": "3착",
+        "deadline": {
+          "class": "클래식급",
+          "turn": {
+            "month": 9,
+            "half": 2
+          }
+        },
+        "requiredFans": 1750,
+        "raceInfo": {
+          "grade": "G2",
+          "venue": "한신",
+          "surface": "잔디",
+          "distance": 2400,
+          "distanceCategory": "중거리",
+          "rotation": "우",
+          "side": "외측"
+        }
+      },
+      {
+        "order": 4,
+        "description": "국화상에서 3착 이내",
+        "raceName": "국화상",
+        "placement": "3착",
+        "deadline": {
+          "class": "클래식급",
+          "turn": {
+            "month": 10,
+            "half": 2
+          }
+        },
+        "requiredFans": 7500,
+        "raceInfo": {
+          "grade": "G1",
+          "venue": "교토",
+          "surface": "잔디",
+          "distance": 3000,
+          "distanceCategory": "장거리",
+          "rotation": "우",
+          "side": "외측"
+        }
+      },
+      {
+        "order": 5,
+        "description": "텐노상 (봄)에서 1착",
+        "raceName": "텐노상 (봄)",
+        "placement": "1착",
+        "deadline": {
+          "class": "시니어급",
+          "turn": {
+            "month": 4,
+            "half": 2
+          }
+        },
+        "requiredFans": 20000,
+        "raceInfo": {
+          "grade": "G1",
+          "venue": "교토",
+          "surface": "잔디",
+          "distance": 3200,
+          "distanceCategory": "장거리",
+          "rotation": "우",
+          "side": "외측"
+        }
+      },
+      {
+        "order": 6,
+        "description": "타카라즈카 기념에서 1착",
+        "raceName": "타카라즈카 기념",
+        "placement": "1착",
+        "deadline": {
+          "class": "시니어급",
+          "turn": {
+            "month": 6,
+            "half": 2
+          }
+        },
+        "requiredFans": 20000,
+        "raceInfo": {
+          "grade": "G1",
+          "venue": "교토",
+          "surface": "잔디",
+          "distance": 2200,
+          "distanceCategory": "중거리",
+          "rotation": "우",
+          "side": "외측"
+        }
+      },
+      {
+        "order": 7,
+        "description": "텐노상 (가을)에서 3착 이내",
+        "raceName": "텐노상 (가을)",
+        "placement": "3착",
+        "deadline": {
+          "class": "시니어급",
+          "turn": {
+            "month": 10,
+            "half": 2
+          }
+        },
+        "requiredFans": 20000,
+        "raceInfo": {
+          "grade": "G1",
+          "venue": "도쿄",
+          "surface": "잔디",
+          "distance": 2000,
+          "distanceCategory": "중거리",
+          "rotation": "좌",
+          "side": null
+        }
+      },
+      {
+        "order": 8,
+        "description": "재팬컵에서 3착 이내",
+        "raceName": "재팬컵",
+        "placement": "3착",
+        "deadline": {
+          "class": "시니어급",
+          "turn": {
+            "month": 11,
+            "half": 2
+          }
+        },
+        "requiredFans": 25000,
+        "raceInfo": {
+          "grade": "G1",
+          "venue": "도쿄",
+          "surface": "잔디",
+          "distance": 2400,
+          "distanceCategory": "중거리",
+          "rotation": "좌",
+          "side": null
+        }
+      },
+      {
+        "order": 9,
+        "description": "아리마 기념에서 1착",
+        "raceName": "아리마 기념",
+        "placement": "1착",
+        "deadline": {
+          "class": "시니어급",
+          "turn": {
+            "month": 12,
+            "half": 2
+          }
+        },
+        "requiredFans": 25000,
+        "raceInfo": {
+          "grade": "G1",
+          "venue": "나카야마",
+          "surface": "잔디",
+          "distance": 2500,
+          "distanceCategory": "장거리",
+          "rotation": "우",
+          "side": "내측"
+        }
+      }
+    ],
+    "sourceUrl": "https://uma.inven.co.kr/db/chara/110602"
   },
   {
     "id": "110701",
